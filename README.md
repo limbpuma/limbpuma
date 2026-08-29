@@ -39,9 +39,9 @@ Die Projekte oben laufen auf einem Ubuntu-VPS, den ich seit über einem Jahr sel
 | Bereich | Was läuft |
 |---|---|
 | Deployment | Docker Compose pro Anwendung, Reverse Proxy mit automatischem TLS, getrennte Netzwerke, keine offenen Datenbank-Ports |
-| Verlässlichkeit | Health-Checks, Uptime-Monitoring mit Alarmierung, dokumentierte Runbooks für Deploy und Rollback |
+| Verlässlichkeit | Health-Checks, Uptime-Monitoring, dokumentierte Runbooks für Deploy und Rollback |
 | Datensicherung | Regelmäßige Backups **mit Wiederherstellungstests** — ein Backup zählt erst, wenn der Restore funktioniert |
-| Härtung | SSH nur mit Schlüssel, Firewall, fail2ban, automatische Sicherheitsupdates, Secrets nur in `.env` |
+| Härtung | fail2ban gegen Brute-Force, automatische Sicherheitsupdates, Secrets ausschließlich in `.env`, keine Container mit erweiterten Rechten |
 
 ---
 
