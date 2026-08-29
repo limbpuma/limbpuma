@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Limber Martinez — Fachinformatiker Anwendungsentwicklung (IHK 2026). Webanwendungen & Backends für echte Betriebe — gebaut, betrieben, gewartet." width="100%">
+  <img src="assets/banner-v2.svg" alt="Limber Martinez — Fachinformatiker Anwendungsentwicklung (IHK 2026). Webanwendungen & Backends für echte Betriebe — gebaut, betrieben, gewartet." width="100%">
 </p>
 
 <p align="center">
