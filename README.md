@@ -67,7 +67,7 @@ Drei kleine, laufende Anwendungen — je eine pro Muster, damit ich es nicht nur
   <img alt="LLM-Integration" src="https://img.shields.io/badge/LLM--Integration-117C66?style=flat-square">
 </p>
 
-**Ausbildung & Nachweise:** Umschulung Fachinformatiker Anwendungsentwicklung, BFW Dortmund (2024–2026, IHK-Prüfung bestanden) · Betriebspraktikum ERP & Backend bei Labor-B, Dortmund (Odoo 18/Python, Laravel, Statamic; Scrum) · Microsoft Azure AI-900 · davor rund zehn Jahre Logistik bei Amazon — daher das Faible für Prozesse, die auch um 3 Uhr nachts funktionieren müssen.
+**Ausbildung & Nachweise:** Umschulung Fachinformatiker Anwendungsentwicklung, BFW Dortmund (2024–2026, IHK-Prüfung bestanden) · Betriebspraktikum ERP & Backend bei Labor-B, Dortmund (Odoo 18/Python, Laravel, Statamic; Scrum) · Microsoft Azure AI-900 · davor rund zehn Jahre in den Kernprozessen eines Amazon-Fulfillment-Centers (Yard, Inbound, Stow, Pick, Pack, Outbound) — ich kenne Lager- und Logistiksoftware aus der Anwenderperspektive und weiß, wie Prozesse aussehen, die auch um 3 Uhr nachts funktionieren müssen.
 
 **Sprachen:** Deutsch (Ausbildung und IHK-Prüfung auf Deutsch) · Español (Muttersprache) · English (Grundkenntnisse, Dokumentation)
 
