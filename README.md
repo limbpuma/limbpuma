@@ -26,8 +26,6 @@ Reale Betriebe, reale Anforderungen (Impressum, DSGVO, Erreichbarkeit), reale Nu
 | **Steinofen Pizza Scharnhorst** — Pizzeria, Dortmund | Speisekarte mit Preisen und Allergenen, „Meine Liste", Event-Anfrage, Karte; Google-Business-Profil für lokales SEO; Deployment und Wartung auf eigenem VPS. | Astro · WebP · VPS | [steinofenpizza-scharnhorst.de](https://steinofenpizza-scharnhorst.de) |
 | **Express Döner Scharnhorst** — Restaurant, Dortmund | Mobile-first Website, Datenaufbereitung, Google-Business-Profil verifiziert; DNS, Deployment, DSGVO-Texte ohne Tracking-Cookies. | Astro · WebP · VPS | [express-doener-scharnhorst.de](https://express-doener-scharnhorst.de) |
 
-**Vor dem Go-live:** Redesign für einen ambulanten Pflegedienst (barrierearm, PHP-Rückruf-Formular ohne Datenspeicherung) · erste Website eines Friseursalons (Marke → Design-System → Astro, Terminanfrage per WhatsApp).
-
 <sub>Der Quellcode dieser Projekte gehört den Auftraggebern und ist deshalb nicht öffentlich. Details und Screenshots: [limbermartinez.com/projekte](https://limbermartinez.com/projekte)</sub>
 
 ---
@@ -45,9 +43,11 @@ Die Projekte oben laufen auf einem Ubuntu-VPS, den ich seit über einem Jahr sel
 
 ---
 
-## KI-Anwendungsmuster (Demos)
+## KI im Produkt, nicht als Demo
 
-Drei kleine, laufende Anwendungen — je eine pro Muster, damit ich es nicht nur „gelesen" habe: **RAG** mit Quellenbelegen ([PflegeLotse](https://pflegelotse.limbermartinez.com), SGB XI, Recall@5 85 %), **Agent mit Tool-Calling** und Mensch-in-der-Schleife ([PostLotse](https://postlotse.limbermartinez.com)), **strukturierte Extraktion** mit deterministischer Validierung und DATEV-Export ([BelegLotse](https://beleglotse.limbermartinez.com)). Python/FastAPI, EU-Modelle (Mistral) oder lokal (Ollama), Eval-Pipelines mit Zahlen statt Gefühl.
+[**Pizza Food**](https://food-pizza.limbermartinez.com) ist eine vollständige Bestellplattform (Speisekarte, Warenkorb, Kasse, Backoffice, Tischbestellung per QR) mit **1.800 automatisierten Tests**. Darin steckt **KAI**, ein Bestell-Assistent, der freien Text in strukturierte Suchkriterien übersetzt — gegen ein **geschlossenes JSON-Schema**, damit das Modell dem Kunden nie Fließtext ausgeben kann, mit abgegrenztem Prompt gegen Prompt-Injection, Rate-Limit pro IP und einem Not-Aus, der ihn ohne Rebuild abschaltet. Modell: Mistral (Frankreich, EU-gehostet).
+
+Gemessen statt behauptet: **16 von 17** Fällen eines Golden-Sets gegen das echte Modell, alle Angriffsfälle bestanden. Der [**Risikobericht**](https://limbermartinez.com/projekte/kai-landing) ist öffentlich und nennt auch die Zahlen, die schlecht ausfielen — samt der Fehler, die erst der echte Modelllauf sichtbar gemacht hat.
 
 ---
 
@@ -67,7 +67,7 @@ Drei kleine, laufende Anwendungen — je eine pro Muster, damit ich es nicht nur
   <img alt="LLM-Integration" src="https://img.shields.io/badge/LLM--Integration-117C66?style=flat-square">
 </p>
 
-**Ausbildung & Nachweise:** Umschulung Fachinformatiker Anwendungsentwicklung, BFW Dortmund (2024–2026, IHK-Prüfung bestanden) · Betriebspraktikum ERP & Backend bei Labor-B, Dortmund (Odoo 18/Python, Laravel, Statamic; Scrum) · Microsoft Azure AI-900 · davor rund zehn Jahre in den Kernprozessen eines Amazon-Fulfillment-Centers (Yard, Inbound, Stow, Pick, Pack, Outbound) — ich kenne Lager- und Logistiksoftware aus der Anwenderperspektive und weiß, wie Prozesse aussehen, die auch um 3 Uhr nachts funktionieren müssen.
+**Ausbildung & Nachweise:** Umschulung Fachinformatiker Anwendungsentwicklung, BFW Dortmund (2024–2026, IHK-Prüfung bestanden) · Betriebspraktikum ERP & Backend bei Labor-B, Dortmund (Odoo 18/Python, Laravel, Statamic; Scrum) · Microsoft Azure AI-900
 
 **Sprachen:** Deutsch (Ausbildung und IHK-Prüfung auf Deutsch) · Español (Muttersprache) · English (Grundkenntnisse, Dokumentation)
 
