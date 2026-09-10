@@ -45,7 +45,7 @@ Die Projekte oben laufen auf einem Ubuntu-VPS, den ich seit über einem Jahr sel
 
 ## KI im Produkt, nicht als Demo
 
-[**Pizza Food**](https://food-pizza.limbermartinez.com) ist eine vollständige Bestellplattform (Speisekarte, Warenkorb, Kasse, Backoffice, Tischbestellung per QR) mit **1.800 automatisierten Tests**. Darin steckt **KAI**, ein Bestell-Assistent, der freien Text in strukturierte Suchkriterien übersetzt — gegen ein **geschlossenes JSON-Schema**, damit das Modell dem Kunden nie Fließtext ausgeben kann, mit abgegrenztem Prompt gegen Prompt-Injection, Rate-Limit pro IP und einem Not-Aus, der ihn ohne Rebuild abschaltet. Modell: Mistral (Frankreich, EU-gehostet).
+[**Pizza Food**](https://food-pizza.limbermartinez.com) ist eine vollständige Bestellplattform (Speisekarte, Warenkorb, Kasse, Backoffice, Tischbestellung per QR) mit **1.800 automatisierten Tests**. Darin steckt ein **KI-Bestellassistent**, der freien Text in strukturierte Suchkriterien übersetzt — gegen ein **geschlossenes JSON-Schema**, damit das Modell dem Kunden nie Fließtext ausgeben kann, mit abgegrenztem Prompt gegen Prompt-Injection, Rate-Limit pro IP und einem Not-Aus, der ihn ohne Rebuild abschaltet. Modell: Mistral (Frankreich, EU-gehostet).
 
 Gemessen statt behauptet: **16 von 17** Fällen eines Golden-Sets gegen das echte Modell, alle Angriffsfälle bestanden. Der [**Risikobericht**](https://limbermartinez.com/projekte/kai-landing) ist öffentlich und nennt auch die Zahlen, die schlecht ausfielen — samt der Fehler, die erst der echte Modelllauf sichtbar gemacht hat.
 
