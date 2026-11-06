@@ -11,7 +11,7 @@
 
 Ich bin **Fachinformatiker für Anwendungsentwicklung** (IHK Dortmund, Abschluss Juni 2026) und baue Webanwendungen und Backends für echte Betriebe — vom ersten Gespräch über Design und Code bis zum Betrieb auf einem eigenen Linux-Server. KI setze ich dort ein, wo sie einen Prozess wirklich abkürzt, und sonst nicht.
 
-> **Offen für:** Anwendungsentwicklung · Anwendungsbetreuung · IT-Betrieb & Support — Dortmund/NRW (hybrid oder vor Ort) sowie remote. **Verfügbar ab sofort.**
+> **Offen für:** Anwendungsbetreuung · ERP-Support · IT-Betrieb & Support · Anwendungsentwicklung — Dortmund/NRW (hybrid oder vor Ort) sowie remote. **Verfügbar zum nächstmöglichen Zeitpunkt.**
 
 ---
 
@@ -27,6 +27,16 @@ Reale Betriebe, reale Anforderungen (Impressum, DSGVO, Erreichbarkeit), reale Nu
 | **Express Döner Scharnhorst** — Restaurant, Dortmund | Mobile-first Website, Datenaufbereitung, Google-Business-Profil verifiziert; DNS, Deployment, DSGVO-Texte ohne Tracking-Cookies. | Astro · WebP · VPS | [express-doener-scharnhorst.de](https://express-doener-scharnhorst.de) |
 
 <sub>Der Quellcode dieser Projekte gehört den Auftraggebern und ist deshalb nicht öffentlich. Details und Screenshots: [limbermartinez.com/projekte](https://limbermartinez.com/projekte)</sub>
+
+---
+
+## Aus dem Lager in die Software
+
+Über zehn Jahre habe ich bei Amazon Logistik in Werne gearbeitet. Daher kenne ich die Abläufe, für die betriebliche Software gebaut wird.
+
+[**Schichtplan-Kiosk**](https://schichtplan-demo.limbermartinez.com): Mitarbeitende sehen ihren Schichtplan per Personalnummer in Sekunden, die Planung bleibt in der bestehenden Excel-Datei. .NET, C#, SQLite. Die Demo läuft mit erfundenen Daten.
+
+Im Praktikum habe ich ERP-Module in Odoo 18 weiterentwickelt, SQL-Datenbanken gepflegt und Fehler mit Lösungsweg in Redmine dokumentiert.
 
 ---
 
