@@ -20,9 +20,9 @@
   <rect x="64" y="76" width="4" height="196" fill="#117C66"/>
   <text x="92" y="118" class="mono" font-size="14" letter-spacing="2" fill="#117C66">FACHINFORMATIKER · ANWENDUNGSENTWICKLUNG (IHK 2026)</text>
   <text x="92" y="176" class="sans" font-size="56" font-weight="700" fill="#21262E" letter-spacing="-1.5">Limber Martinez</text>
-  <text x="92" y="212" class="sans" font-size="21" fill="#474D57">Webanwendungen &amp; Backends für echte Betriebe.</text>
-  <text x="92" y="236" class="sans" font-size="16" fill="#6B7079">Gebaut, betrieben, gewartet — auf eigenem Linux-Server.</text>
-  <text x="92" y="266" class="mono" font-size="13" fill="#6B7079">Python · FastAPI/Django · TypeScript · Astro · PostgreSQL · Docker · Linux · KI-Integration</text>
+  <text x="92" y="212" class="sans" font-size="21" fill="#474D57">Anwendungsbetreuung, ERP und Webanwendungen.</text>
+  <text x="92" y="236" class="sans" font-size="16" fill="#6B7079">Über 10 Jahre Logistik, Betrieb auf eigenem Linux-Server.</text>
+  <text x="92" y="266" class="mono" font-size="13" fill="#6B7079">Python · SQL · Odoo · PostgreSQL · TypeScript · Docker · Linux · KI-Integration</text>
 
   <!-- right column: status card -->
   <g transform="translate(860 76)">
@@ -30,9 +30,9 @@
     <rect x="0" y="0" width="276" height="4" rx="2" fill="#117C66"/>
     <text x="20" y="38" class="mono" font-size="11" letter-spacing="1.5" fill="#6B7079">STATUS</text>
     <circle cx="26" cy="64" r="5" fill="#117C66"/>
-    <text x="40" y="69" class="sans" font-size="16" font-weight="600" fill="#21262E">Verfügbar ab sofort</text>
+    <text x="40" y="69" class="sans" font-size="16" font-weight="600" fill="#21262E">Nächstmöglich verfügbar</text>
     <text x="20" y="98" class="sans" font-size="14" fill="#474D57">Dortmund · NRW · hybrid / remote</text>
-    <text x="20" y="122" class="sans" font-size="14" fill="#474D57">Anwendungsentwicklung · Anwendungs-</text>
-    <text x="20" y="142" class="sans" font-size="14" fill="#474D57">betreuung · IT-Betrieb / Support</text>
+    <text x="20" y="122" class="sans" font-size="14" fill="#474D57">Anwendungsbetreuung · ERP-</text>
+    <text x="20" y="142" class="sans" font-size="14" fill="#474D57">Support · IT-Betrieb</text>
   </g>
 </svg>
