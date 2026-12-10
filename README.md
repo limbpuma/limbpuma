@@ -63,7 +63,7 @@ Die beiden Restaurant-Websites und meine Demos laufen auf einem Ubuntu-VPS, den 
 
 ## KI in meinen Projekten
 
-[**Pizza Food**](https://food-pizza.limbermartinez.com) ist eine vollständige Bestellplattform (Speisekarte, Warenkorb, Kasse, Backoffice, Tischbestellung per QR) online als Demo. Getestet mit Vitest, Playwright, Pa11y (Barrierefreiheit) und Lighthouse (Ladezeit). Darin steckt ein **KI-Bestellassistent**, der den Wunsch des Kunden in eine Suche in der Speisekarte übersetzt. Er ist gegen Manipulation und Überlastung geschützt; das Modell kommt von Mistral (EU).
+[**Pizza Food**](https://food-pizza.limbermartinez.com) ist eine vollständige Bestellplattform (Speisekarte, Warenkorb, Kasse, Backoffice, Tischbestellung per QR), online als Demo. Getestet mit Vitest, Playwright, Pa11y (Barrierefreiheit) und Lighthouse (Ladezeit). Darin steckt ein **KI-Bestellassistent**, der den Wunsch des Kunden in eine Suche in der Speisekarte übersetzt. Er ist gegen Manipulation und Überlastung geschützt; das Modell kommt von Mistral (EU).
 
 Mit festen Testfällen geprüft: 16 von 17 bestanden, alle Angriffsfälle abgewehrt. Zum [Risikobericht](https://limbermartinez.com/projekte/kai-landing).
 
