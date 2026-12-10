@@ -17,14 +17,13 @@ Ich bin **Fachinformatiker für Anwendungsentwicklung** (IHK Dortmund, Abschluss
 
 ## Projekte für lokale Betriebe
 
-Websites für echte Betriebe, mit Impressum und Datenschutz. Zwei sind online, zwei sind derzeit in Wartung.
+Websites für echte Betriebe in Dortmund, mit Impressum und Datenschutz. Alle sind online.
 
 | Projekt | Was ich gebaut habe | Stack | Live |
 |---|---|---|---|
-| **gestoria24.de** — Gestoría in Deutschland | Dreisprachige Landing (ES/DE/EN) + Python-Backend: Lead-API, automatisches E-Mail-Einlesen und -Verarbeitung, privates CRM. Infra auf Hetzner (DE) mit Docker, Caddy und verschlüsselten Backups. | Astro · Django · PostgreSQL · Docker · Caddy | derzeit in Wartung |
-| **Seguros Martínez** — Versicherungsmakler (§ 34d) | Editoriale, mehrsprachige Website; SMTP-Anbindung an das bestehende Kunden-Backend (kein eigenes Backend nötig); kompletter Hosting- und Domain-Umzug inkl. DNS; Compliance-Texte. | Astro · SMTP · DNS · Hetzner | derzeit in Wartung |
 | **Steinofen Pizza Scharnhorst** — Pizzeria, Dortmund | Speisekarte mit Preisen und Allergenen, „Meine Liste", Event-Anfrage, Karte; Google-Business-Profil für lokales SEO; Deployment und Wartung auf eigenem VPS. | Astro · WebP · VPS | [steinofenpizza-scharnhorst.de](https://steinofenpizza-scharnhorst.de) |
 | **Express Döner Scharnhorst** — Restaurant, Dortmund | Mobile-first Website, Datenaufbereitung, Google-Business-Profil verifiziert; DNS, Deployment, DSGVO-Texte ohne Tracking-Cookies. | Astro · WebP · VPS | [express-doener-scharnhorst.de](https://express-doener-scharnhorst.de) |
+| **Integra Pflegedienst** — Pflegedienst, Dortmund | Redesign der Website: Kontaktformular mit PHP ohne Datenspeicherung, geprüft auf Barrierefreiheit (axe und Screenreader NVDA), Umzug auf dem bestehenden Hosting. | Astro · PHP | [pflegedienst-integra.de](https://pflegedienst-integra.de) |
 
 <sub>Der Quellcode dieser Projekte gehört den Auftraggebern und ist deshalb nicht öffentlich. Details und Screenshots: [limbermartinez.com/projekte](https://limbermartinez.com/projekte)</sub>
 
@@ -65,7 +64,7 @@ Die beiden Restaurant-Websites und meine Demos laufen auf einem Ubuntu-VPS, den 
 
 [**Pizza Food**](https://food-pizza.limbermartinez.com) ist eine vollständige Bestellplattform (Speisekarte, Warenkorb, Kasse, Backoffice, Tischbestellung per QR), online als Demo. Getestet mit Vitest, Playwright, Pa11y (Barrierefreiheit) und Lighthouse (Ladezeit). Darin steckt ein **KI-Bestellassistent**, der den Wunsch des Kunden in eine Suche in der Speisekarte übersetzt. Er ist gegen Manipulation und Überlastung geschützt; das Modell kommt von Mistral (EU).
 
-Mit festen Testfällen geprüft: 16 von 17 bestanden, alle Angriffsfälle abgewehrt. Zum [Risikobericht](https://limbermartinez.com/projekte/kai-landing).
+Wie ich den Assistenten getestet habe und was noch offen ist, steht im [Risikobericht](https://limbermartinez.com/projekte/kai-landing).
 
 ---
 
