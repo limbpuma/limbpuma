@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner-v2.svg" alt="Limber Martinez — Fachinformatiker Anwendungsentwicklung (IHK 2026). Anwendungsbetreuung, ERP und Webanwendungen, über 10 Jahre Logistik." width="100%">
+  <img src="assets/banner-v2.svg" alt="Limber Martinez — Fachinformatiker Anwendungsentwicklung (IHK 2026). Software mit Claude Code: geplant, getestet, betrieben." width="100%">
 </p>
 
 <p align="center">
@@ -9,9 +9,22 @@
   <img alt="Standort" src="https://img.shields.io/badge/Dortmund%20%C2%B7%20NRW-F7F6F3?style=flat-square&labelColor=F7F6F3&color=F7F6F3&logoColor=21262E&logo=googlemaps">
 </p>
 
-Ich bin **Fachinformatiker für Anwendungsentwicklung** (IHK Dortmund, Abschluss Juni 2026) und baue Webanwendungen und Backends für echte Betriebe — vom ersten Gespräch über Design und Code bis zum Betrieb auf einem eigenen Linux-Server. KI setze ich dort ein, wo sie einen Prozess wirklich abkürzt, und sonst nicht.
+Ich bin **Fachinformatiker für Anwendungsentwicklung** (IHK Dortmund, Abschluss Juni 2026) und entwickle Software mit KI-Agenten. Seit Mitte 2025 arbeite ich mit **Claude Code** — und verantworte das Ergebnis: Ich kläre das Problem, schreibe die Spezifikation, prüfe und teste den Code und betreibe die Anwendungen auf meinem eigenen Linux-Server.
 
-> **Offen für:** Anwendungsbetreuung · ERP-Support · IT-Betrieb & Support · Anwendungsentwicklung — Dortmund/NRW (hybrid oder vor Ort) sowie remote. **Verfügbar zum nächstmöglichen Zeitpunkt.**
+> **Offen für:** Softwareentwicklung · Anwendungsentwicklung · KI-gestützte Entwicklung · ERP-Entwicklung — Dortmund/NRW (hybrid oder vor Ort) sowie remote. **Verfügbar zum nächstmöglichen Zeitpunkt.**
+
+---
+
+## So arbeite ich mit Claude Code
+
+Bevor Claude Code eine Zeile schreibt, steht fest, was gebaut wird und wie ich prüfe, dass es stimmt. Jede Phase endet mit einer Entscheidung: weiter, anpassen oder stoppen.
+
+1. **Ziel klären** — welches Problem, was soll sich messbar verbessern.
+2. **Anforderungen** — in einfachen Sätzen, jeweils mit einem Beispiel. Etwa: „Ein Termin darf nicht in der Vergangenheit liegen."
+3. **Spezifikation** — welche Dateien sich ändern und welcher Test zeigt, dass jede Anforderung erfüllt ist.
+4. **Umsetzen mit Claude Code** — auf einem eigenen Git-Branch, der Test zuerst; den Code lese ich, bevor ich ihn übernehme.
+5. **Testen** — eine Pipeline prüft jede Änderung: Playwright, Pa11y und axe (Barrierefreiheit), Lighthouse (Ladezeit), Semgrep (Sicherheit). Dazu baue ich absichtlich einen Fehler ein: Bemerkt ihn kein Test, fehlt einer.
+6. **Vorschau und Veröffentlichung** — erst lokal, dann auf meinen Linux-Server. Ändert sich danach noch etwas, kommt es zuerst in die Anforderungen und dann in den Code.
 
 ---
 
@@ -29,23 +42,16 @@ Websites für echte Betriebe in Dortmund, mit Impressum und Datenschutz. Alle si
 
 ---
 
-## Aus dem Lager in die Software
+## ERP und Abläufe im Betrieb
 
-Über zehn Jahre habe ich bei Amazon Logistik in Werne gearbeitet. Daher kenne ich die Abläufe, für die betriebliche Software gebaut wird.
+Im Praktikum habe ich ERP-Module in Odoo 18 weiterentwickelt (Python, XML), SQL-Datenbanken gepflegt und Fehler mit Lösungsweg in Redmine dokumentiert.
 
 [**Schichtplan-Kiosk**](https://schichtplan-demo.limbermartinez.com): Mitarbeitende sehen ihren Schichtplan per Personalnummer in Sekunden, die Planung bleibt in der bestehenden Excel-Datei. .NET, C#, SQLite. Die Demo läuft mit erfundenen Daten.
 
-Im Praktikum habe ich ERP-Module in Odoo 18 weiterentwickelt, SQL-Datenbanken gepflegt und Fehler mit Lösungsweg in Redmine dokumentiert.
+<sub>Davor: 2013–2024 Logistik bei Amazon in Werne — dort habe ich gelernt, wie Abläufe und Systeme im Betrieb zusammenspielen.</sub>
 
 ---
 
-## So arbeite ich
-
-Problem und Ziel klären → Anforderungen festlegen → technische Spezifikation → Umsetzung mit Claude Code → Tests → Veröffentlichung.
-
-Beispiel dafür ist der Schichtplan-Kiosk. Kleine Projekte zum Lernen: ein Sprachtrainer mit Bewertung der Aussprache (Go, SQLite, Azure Speech) und eine Textsuche in Fachbüchern (Python, SQLite).
-
----
 
 ## Betrieb: eigener Linux-Server
 
@@ -71,12 +77,14 @@ Wie ich den Assistenten getestet habe und was noch offen ist, steht im [Risikobe
 ## Werkzeuge
 
 <p>
+  <img alt="Claude Code" src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=claude&logoColor=white">
   <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
   <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white">
   <img alt="Django" src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white">
   <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white">
   <img alt="Astro" src="https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white">
   <img alt="React" src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB">
+  <img alt="Odoo" src="https://img.shields.io/badge/Odoo%2018-714B67?style=flat-square&logo=odoo&logoColor=white">
   <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white">
   <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white">
   <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black">
